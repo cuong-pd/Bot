@@ -1,0 +1,2 @@
+# Bot
+bot for discord
